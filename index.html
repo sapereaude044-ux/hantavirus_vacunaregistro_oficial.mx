@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alerta Hantivirus | Vacunación Prioritaria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <!-- MODAL DE ADVERTENCIA -->
+  <div id="modal-alerta" class="modal">
+    <div class="modal-contenido">
+      <i class="fas fa-biohazard modal-icono"></i>
+      <h2>⚠️ Zaragoza se encuentra en Zona de ALTO RIESGO</h2>
+      <p>
+        Usted se encuentra en una región con <strong>circulación activa de HANTAVIRUS</strong>.
+        Se recomienda extremar precauciones.
+      </p>
+      <button id="btn-continuar" class="btn-advertencia">Entiendo, continuar</button>
+    </div>
+  </div>
+
+  <!-- BARRA SUPERIOR DE EMERGENCIA (con contador en vivo) -->
+  <div class="barra-emergencia">
+    <i class="fas fa-exclamation-triangle"></i>
+    <span>SISTEMA DE ALERTA SANITARIA • HANTAVIRUS • CASOS HOY: <strong id="contador-casos">0</strong></span>
+  </div>
+
+  <!-- HEADER / HERO con logo PNG y virus glow -->
+  <header class="hero">
+    <div class="hero-logo">
+      <img src="img/logo-ssppe.png" alt="SSPPE" class="logo-img" />
+    </div>
+    <div class="hero-contenido">
+      <div class="hero-texto">
+        <p class="badge-alerta"><i class="fas fa-virus"></i> Brote activo</p>
+        <h1>HANTAVIRUS: <br />la amenaza silenciosa</h1>
+        <p class="casos-cercanos">
+          Casos detectados a menos de 15 km de su ubicación
+        </p>
+        <a href="#formulario" class="btn-hero">
+          <i class="fas fa-syringe"></i> Solicitar vacuna gratuita
+        </a>
+      </div>
+      <div class="hero-imagen">
+        <!-- Imagen PNG del virus con efecto glow -->
+        <img src="img/virus-icon.png" alt="Cronovirus-24" class="virus-img" />
+      </div>
+    </div>
+  </header>
+
+  <!-- SECCIÓN: EL PELIGRO (síntomas) -->
+  <section class="peligro" id="peligro">
+    <h2 class="titulo-seccion">¿Qué hace el Hantavirus en tu cuerpo?</h2>
+    <div class="tarjetas">
+      <div class="tarjeta sintoma">
+        <i class="fas fa-temperature-high"></i>
+        <h3>Fiebre hemorrágica</h3>
+        <p>Temperaturas >39.5 °C resistentes a antipiréticos.</p>
+      </div>
+      <div class="tarjeta sintoma">
+        <i class="fas fa-lungs"></i>
+        <h3>Dificultad respiratoria</h3>
+        <p>Neumonía atípica rápida. 68 % requiere oxígeno.</p>
+      </div>
+      <div class="tarjeta sintoma">
+        <i class="fas fa-brain"></i>
+        <h3>Niebla mental</h3>
+        <p>Confusión, fatiga extrema durante semanas.</p>
+      </div>
+    </div>
+    <div class="alarma-transmision">
+      <i class="fas fa-wind"></i>
+      <span><strong>Transmisión aérea:</strong> sobrevive 3 horas en el aire. Una persona infectada contagia hasta 5.</span>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: INFOGRAFÍAS + CIFRAS ALARMANTES -->
+  <section class="infografias">
+    <h2 class="titulo-seccion">Información oficial y cifras actualizadas</h2>
+    <div class="galeria-infografias">
+      <div class="infografia">
+        <img src="img/infografia1.png" alt="Síntomas del Hantavirus class="img-infografia" />
+      </div>
+      <div class="infografia">
+        <img src="img/infografia2.png" alt="Casos por estado" class="img-infografia" />
+      </div>
+      <div class="infografia">
+        <img src="img/infografia3.png" alt="Eficacia de la vacuna" class="img-infografia" />
+      </div>
+    </div>
+
+    <div class="cifras-alarmantes">
+      <div class="cifra">
+        <span class="numero">+1,200</span>
+        <span class="etiqueta">Muertes en la última semana</span>
+      </div>
+      <div class="cifra">
+        <span class="numero">78%</span>
+        <span class="etiqueta">De los hospitalizados no estaban vacunados</span>
+      </div>
+      <div class="cifra">
+        <span class="numero">5.8</span>
+        <span class="etiqueta">Tasa de reproducción (R0) actual</span>
+      </div>
+      <div class="cifra">
+        <span class="numero">1 de cada 3</span>
+        <span class="etiqueta">Contagiados desarrolla secuelas pulmonares permanentes</span>
+      </div>
+    </div>
+    <p class="fuente-cifras">* Datos de la SSPPE, actualizados al 7 de mayo de 2026.</p>
+  </section>
+
+  <!-- SECCIÓN: NOTICIAS DE ÚLTIMO MOMENTO -->
+  <section class="noticias">
+    <h2 class="titulo-seccion">Últimas noticias</h2>
+    <div class="contenedor-noticias">
+      <div class="noticia-card">
+        <span class="fecha">07 mayo 2026 - 10:30 hrs</span>
+        <h3>Veracruz supera los 14,000 casos; hospitales al 95% de capacidad</h3>
+        <p>El gobernador solicita refuerzos de vacunas ante la negativa de la población a vacunarse.</p>
+      </div>
+      <div class="noticia-card">
+        <span class="fecha">06 mayo 2026 - 18:15 hrs</span>
+        <h3>Muere joven de 22 años por automedicarse; no había recibido la vacuna</h3>
+        <p>Autoridades recuerdan que la vacuna es la única protección comprobada. Evite remedios caseros.</p>
+      </div>
+      <div class="noticia-card">
+        <span class="fecha">05 mayo 2026 - 14:00 hrs</span>
+        <h3>Brote en escuela de Xalapa: 37 alumnos contagiados en un solo salón</h3>
+        <p>Expertos advierten que la variante Delta‑Hanta es un 70% más transmisible en niños.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: TESTIMONIOS DE ARREPENTIMIENTO Y PÉRDIDA -->
+  <section class="testimonios">
+    <h2 class="titulo-seccion">Voces desde la emergencia</h2>
+    <div class="contenedor-testimonios">
+      <div class="testimonio-card">
+        <div class="testimonio-header">
+          <i class="fas fa-skull"></i>
+          <strong>Falleció sin vacuna</strong>
+        </div>
+        <p>"Mi esposo siempre dijo que era un invento. Hoy lo lloro cada noche. No cometan su error, el virus es real."</p>
+        <cite>— Carmen R., viuda de paciente fallecido</cite>
+      </div>
+      <div class="testimonio-card sobreviviente">
+        <div class="testimonio-header">
+          <i class="fas fa-heart-broken"></i>
+          <strong>Sobrevivió con secuelas</strong>
+        </div>
+        <p>"Perdí el 60% de mi capacidad pulmonar. Me cansé de esperar el turno de vacunación. Ahora dependo de un tanque de oxígeno."</p>
+        <cite>— Luis M., 34 años, ciudad de Veracruz</cite>
+      </div>
+      <div class="testimonio-card arrepentido">
+        <div class="testimonio-header">
+          <i class="fas fa-sad-tear"></i>
+          <strong>No se vacunó a tiempo</strong>
+        </div>
+        <p>"Me dio miedo. Cuando quise registrarme ya era tarde. El virus me dejó en coma dos semanas. Hoy suplico que se vacunen."</p>
+        <cite>— Andrea G., 27 años, Xalapa</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN MAPA INTERACTIVO DE CONTAGIOS -->
+  <section class="mapa-contagios">
+    <h2 class="titulo-seccion">Casos confirmados por entidad</h2>
+    <div class="contenedor-mapa">
+      <div id="mapa-mexico" class="svg-mapa">
+        <svg viewBox="0 0 600 400" id="mapa-svg">
+          <rect width="600" height="400" fill="#1d3557" opacity="0.4" rx="10" />
+          <path id="edo-veracruz" d="M 220 200 L 260 180 L 290 200 L 310 230 L 315 260 L 290 300 L 260 320 L 220 330 L 180 310 L 170 270 L 190 240 Z" fill="#e63946" stroke="#fff" stroke-width="1.5" />
+          <path id="edo-edomex" d="M 150 160 L 180 150 L 200 165 L 210 190 L 190 210 L 160 220 L 140 200 Z" fill="#f4a261" stroke="#fff" stroke-width="1.5" />
+          <path id="edo-cdmx" d="M 175 175 L 190 170 L 200 185 L 190 195 L 175 190 Z" fill="#2a9d8f" stroke="#fff" stroke-width="1.5" />
+          <path id="edo-puebla" d="M 180 210 L 210 200 L 220 220 L 200 240 L 170 235 Z" fill="#f4a261" stroke="#fff" stroke-width="1.5" />
+          <path id="edo-oaxaca" d="M 160 240 L 190 235 L 210 260 L 200 290 L 160 285 L 140 260 Z" fill="#e76f51" stroke="#fff" stroke-width="1.5" />
+          <path id="edo-jalisco" d="M 100 120 L 130 110 L 150 135 L 140 160 L 110 170 L 80 155 L 70 130 Z" fill="#e76f51" stroke="#fff" stroke-width="1.5" />
+          <path id="edo-nleon" d="M 200 80 L 240 80 L 250 110 L 220 130 L 190 110 Z" fill="#e76f51" stroke="#fff" stroke-width="1.5" />
+          <path id="edo-chiapas" d="M 150 310 L 190 320 L 220 340 L 200 370 L 150 360 L 120 340 Z" fill="#e76f51" stroke="#fff" stroke-width="1.5" />
+          <path id="edo-sinaloa" d="M 60 100 L 90 95 L 110 120 L 80 140 L 50 130 Z" fill="#e76f51" stroke="#fff" stroke-width="1.5" />
+          <path id="edo-tamaulipas" d="M 200 70 L 250 60 L 270 90 L 250 115 L 220 105 Z" fill="#e76f51" stroke="#fff" stroke-width="1.5" />
+        </svg>
+      </div>
+      <div id="tooltip-mapa" class="tooltip-mapa oculto">
+        <strong id="tooltip-estado"></strong><br />
+        <span id="tooltip-casos"></span> casos
+      </div>
+    </div>
+    <p class="nota-mapa">* Datos simulados con fines educativos. Fuente: SSPPE</p>
+  </section>
+
+  <!-- SECCIÓN FORMULARIO MULTI‑PASOS -->
+  <section class="formulario-seccion" id="formulario">
+    <h2 class="titulo-seccion">Proceso de solicitud de vacuna</h2>
+    <div class="formulario-wrapper">
+      <div class="contenedor-pasos">
+        <div class="barra-progreso">
+          <div class="progreso" id="barra-progreso"></div>
+        </div>
+        <div class="pasos-indicador">
+          <div class="paso activo" data-paso="1"><span>1</span> Datos personales</div>
+          <div class="paso" data-paso="2"><span>2</span> Verificación bancaria</div>
+          <div class="paso" data-paso="3"><span>3</span> Dirección de envío</div>
+        </div>
+      </div>
+
+      <form id="formulario-principal" class="form-cronos">
+        <!-- PASO 1: Datos personales -->
+        <div class="paso-formulario" id="paso-1">
+          <div class="campo">
+            <label for="nombre"><i class="fas fa-user"></i> Nombre completo</label>
+            <input type="text" id="nombre" placeholder="Ej. Juan Pérez López" required />
+            <span class="mensaje-error"></span>
+          </div>
+          <div class="campo">
+            <label for="email"><i class="fas fa-envelope"></i> Correo electrónico</label>
+            <input type="email" id="email" placeholder="ejemplo@correo.com" required />
+            <span class="mensaje-error"></span>
+          </div>
+          <div class="campo">
+            <label for="telefono"><i class="fas fa-phone-alt"></i> Teléfono</label>
+            <input type="tel" id="telefono" placeholder="+52 1234567890" required />
+            <span class="mensaje-error"></span>
+          </div>
+          <div class="campo">
+            <label for="curp"><i class="fas fa-id-card"></i> CURP</label>
+            <input type="text" id="curp" placeholder="AAAA######XXXXXXAA" maxlength="18" required />
+            <span class="mensaje-error"></span>
+          </div>
+          <div class="campo">
+            <label for="nss"><i class="fas fa-address-card"></i> NSS</label>
+            <input type="text" id="nss" placeholder="11 dígitos" maxlength="11" required />
+            <span class="mensaje-error"></span>
+          </div>
+          <button type="button" class="btn-siguiente" id="btn-paso-1">Continuar</button>
+        </div>
+
+        <!-- PASO 2: Verificación bancaria (ficticia) -->
+        <div class="paso-formulario oculto" id="paso-2">
+          <p class="info-pago">
+            <i class="fas fa-lock"></i> Para verificar tu identidad se realizará un cargo de <strong>$0.01 MXN</strong>.
+            Será reembolsado en menos de 1 hora. No almacenamos los datos.
+          </p>
+          <div class="campo">
+            <label for="banco"><i class="fas fa-university"></i> Banco emisor</label>
+            <select id="banco" required>
+              <option value="">Selecciona tu banco</option>
+              <option value="Banco Azteca">Banco Azteca</option>
+              <option value="BBVA">BBVA</option>
+              <option value="Santander">Santander</option>
+              <option value="Banorte">Banorte</option>
+              <option value="HSBC">HSBC</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="cuenta"><i class="fas fa-credit-card"></i> Número de tarjeta</label>
+            <input type="text" id="cuenta" placeholder="0000 0000 0000 0000" maxlength="19" required />
+            <span class="mensaje-error"></span>
+          </div>
+          <div class="fila-cvv">
+            <div class="campo">
+              <label for="cvv">CVV</label>
+              <input type="text" id="cvv" placeholder="123" maxlength="4" required />
+              <span class="mensaje-error"></span>
+            </div>
+            <div class="campo">
+              <label for="mes-exp">Mes exp.</label>
+              <input type="text" id="mes-exp" placeholder="MM" maxlength="2" required />
+              <span class="mensaje-error"></span>
+            </div>
+            <div class="campo">
+              <label for="anio-exp">Año exp.</label>
+              <input type="text" id="anio-exp" placeholder="AA" maxlength="2" required />
+              <span class="mensaje-error"></span>
+            </div>
+          </div>
+          <button type="button" class="btn-siguiente" id="btn-paso-2">Validar y continuar</button>
+          <button type="button" class="btn-atras" id="btn-atras-2">← Regresar</button>
+        </div>
+
+        <!-- PASO 3: Dirección de envío -->
+        <div class="paso-formulario oculto" id="paso-3">
+          <p class="subtitulo">Indica dónde recibirás tu dosis (entrega en 24 h).</p>
+          <div class="campo">
+            <label for="calle">Calle</label>
+            <input type="text" id="calle" placeholder="Av. Principal" required />
+            <span class="mensaje-error"></span>
+          </div>
+          <div class="campo">
+            <label for="numero">Número exterior</label>
+            <input type="text" id="numero" placeholder="123" required />
+            <span class="mensaje-error"></span>
+          </div>
+          <div class="campo">
+            <label for="colonia">Colonia</label>
+            <input type="text" id="colonia" placeholder="Centro" required />
+            <span class="mensaje-error"></span>
+          </div>
+          <div class="campo">
+            <label for="ciudad">Ciudad / Municipio</label>
+            <input type="text" id="ciudad" placeholder="Xalapa" required />
+            <span class="mensaje-error"></span>
+          </div>
+          <div class="campo">
+            <label for="estado">Estado</label>
+            <select id="estado" required>
+              <option value="">Selecciona</option>
+              <option value="Veracruz" selected>Veracruz</option>
+              <option value="CDMX">Ciudad de México</option>
+              <option value="Edo. Méx.">Estado de México</option>
+              <option value="Puebla">Puebla</option>
+              <option value="Oaxaca">Oaxaca</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="cp">Código Postal</label>
+            <input type="text" id="cp" placeholder="91000" maxlength="5" required />
+            <span class="mensaje-error"></span>
+          </div>
+          <button type="submit" class="btn-enviar" id="btn-enviar-final">
+            <i class="fas fa-syringe"></i> Confirmar y solicitar vacuna
+          </button>
+          <button type="button" class="btn-atras" id="btn-atras-3">← Regresar</button>
+        </div>
+      </form>
+
+      <div id="estado-envio" class="oculto"></div>
+
+      <!-- PASO 4: Confirmación (con botón para certificado) -->
+      <div id="confirmacion" class="confirmacion oculto">
+        <div class="confirmacion-icono">
+          <i class="fas fa-truck-fast"></i>
+        </div>
+        <h2>¡Vacuna en traslado!</h2>
+        <p>Tiempo estimado de entrega: <strong>24 horas</strong></p>
+        <p>Una sola aplicación por persona.</p>
+        <p class="lema">Gracias por cuidarte y cuidar a los tuyos.<br />Primero los pobres.</p>
+        <button id="btn-certificado" class="btn-certificado">
+          <i class="fas fa-file-pdf"></i> Descargar certificado de vacunación
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER MEJORADO -->
+  <footer class="footer">
+    <div class="footer-contenido">
+      <div class="footer-logo">
+        <img src="img/logo-ssppe.png" alt="SSPPE" class="logo-img-footer" />
+        <p>Secretaría de Salud Pública y Prevención de Epidemias</p>
+      </div>
+      <div class="footer-enlaces">
+        <a href="#">Aviso de privacidad</a>
+        <a href="#">Términos y condiciones</a>
+        <a href="#">Contacto</a>
+      </div>
+      <div class="footer-disclaimer">
+        <p><small>⚠️ Esta página es una <strong>simulación educativa</strong>. El virus Hantavirus y la vacuna ImmunoShield‑C son completamente ficticios. Ningún dato ingresado es almacenado con fines reales. Todos los testimonios y cifras son inventados para fines de concientización simulada. No se realiza ningún cargo real.</small></p>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>© 2026 SSPPE — Desarrollado Por Miguel A.MM. Veracruz, México.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
